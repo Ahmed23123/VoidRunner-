@@ -26,9 +26,10 @@ jobs:
           npx cap add android
           npx cap sync android
           mkdir -p assets
+          npm install --no-save @capacitor/assets
           if [ -f icon.png ]; then cp icon.png assets/icon.png; fi
-          if [ -f icon.jpg ]; then convert icon.jpg assets/icon.png; fi
-          npx --yes @capacitor/assets generate --android
+          if [ -f icon.jpg ]; then node -e "require('sharp')('icon.jpg').png().toFile('assets/icon.png')"; fi
+          npx @capacitor/assets generate --android
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
