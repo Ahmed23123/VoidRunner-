@@ -1,0 +1,18 @@
+{
+  "name": "Void Runner 3D",
+  "short_name": "Void Runner",
+  "description": "Infinite 3D space plane obstacle dodger with procedural realms.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#02030a",
+  "theme_color": "#02030a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
